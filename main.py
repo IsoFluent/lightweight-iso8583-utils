@@ -2,6 +2,7 @@ from parser import ISO8583Parser
 import json
 
 def main():
+    # Parse the message
     # Sample ISO 8583 Message (Hex Dump)
     # MTI: 0200 (Authorization Request)
     # Bitmap: 7224000000000000 
